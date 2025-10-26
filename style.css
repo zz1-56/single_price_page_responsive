@@ -1,0 +1,305 @@
+body {
+  font-family: 'Karla', sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: hsl(204, 43%, 93%);
+}
+
+/* Mobile design */
+
+body{
+    min-height: 800px;
+}
+
+/* the main parent all elements into it  */
+.main_parent{
+
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    min-width: 350px;
+}
+
+
+/* first section join communtiy */
+
+
+
+.main_parent .join_community p {
+    white-space: pre-line;
+}
+.main_parent .join_community{
+    
+    padding-top: 5%;
+    background-color: white;
+    padding-left: 8%;
+    border-radius: 10px 10px 0 0;
+    padding-bottom: 6%;
+    
+
+}
+.main_parent .join_community h1{
+    color: hsl(179, 62%, 43%);
+    font-size: x-large;
+    
+
+}
+.main_parent .join_community .money_back_p{
+    color: hsl(71, 73%, 54%);
+    font-size: large;
+
+}
+.main_parent .join_community .title_p{
+    color: hsl(218, 22%, 67%);
+    line-height: 1.8;
+
+}
+
+/* second section subscirption*/
+.subscirption{
+
+    background-color:  hsl(179, 62%, 43%);
+    
+}
+.subscirption *{
+    padding-left: 8%;
+
+}
+.subscirption h2{
+    color: white;
+    font-size: large;
+    font-weight: 200;
+    
+
+}
+.subscirption .price{
+    display: inline-block;
+    color: white;
+    font-size: xx-large;
+
+    margin: 0%;
+    font-weight: 700;
+    
+    vertical-align: middle;
+    
+
+}
+.subscirption .price span{
+    padding: 0%;
+    color: hsl(204deg 48.13% 88.14% / 70%);;
+    font-size: medium;
+    font-weight: 100;
+    
+    vertical-align: middle;
+    display: inline-block;
+
+}
+
+.subscirption .full_access{
+    color:hsl(204deg 43% 93% / 78%);
+    font-size: large;
+    
+    margin-top: 2%;
+
+}
+.subscirption button {
+display: block;
+width: 85%;
+margin: 8% auto;
+padding: 5% 20%;
+background: linear-gradient(hsl(71, 73%, 54%), hsl(71, 73%, 48%));
+color: white;
+font-family: 'Karla', sans-serif;
+font-size: 1rem;
+font-weight: 700;
+border: none;
+border-radius: 7px;
+text-align: center;
+cursor: pointer;
+transition: all 0.35s ease;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.subscirption button:hover {
+background: linear-gradient(hsl(71, 73%, 60%), hsl(71, 73%, 54%));
+transform: translateY(-2px);
+box-shadow: 0 8px 15px rgba(0, 0, 0, 0.25);
+}
+
+
+
+/* third section why us */
+.why_us{
+    background-color: hsl(179, 47%, 52%);    
+    padding-left: 8%;
+    padding-bottom: 3%;
+    border-radius: 0 0 10px 10px;
+}
+.why_us h3 {
+    color:hsl(204, 43%, 93%);
+    font-size: larger;
+
+
+}
+.why_us p {
+    color: hsl(204deg 43% 93% / 78%);
+    line-height: 1.5;
+    white-space: pre-line;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* Tablet design */
+@media (min-width:541px) and (max-width:1024px) {
+    body{
+        min-height: 1160px;
+
+    }
+    .main_parent .join_community h1 {
+        font-size: xx-large;
+
+    }
+    .main_parent .join_community .money_back_p{
+        
+        font-size: x-large;
+
+    }
+    .main_parent .join_community .title_p{
+        font-size: larger;
+
+    }
+    /* second section subscirption*/
+    .subscirption h2{
+
+        font-size: x-large;
+
+        
+
+    }
+    .subscirption .price{
+
+        font-size: 40px;
+
+    }
+    .subscirption .price span{
+
+        font-size: large;
+
+    }
+    .subscirption .full_access{
+        color:hsl(204deg 43% 93% / 78%);
+        font-size: larger;
+        
+        margin-top: 2%;
+
+    }
+    .subscirption button {
+        padding: 4% 15%;
+        margin: 5% auto;
+        margin-bottom: 9%;
+        font-size: x-large;
+        
+    }
+    /* third section why us */
+    .why_us h3{
+        font-size: xx-large;
+    }
+    .why_us p{
+        font-size: x-large
+    }
+}
+
+
+
+
+
+
+
+
+
+/* Desktop design */
+@media (min-width:1025px) {
+    body{
+        height:auto;
+    }
+
+    .main_parent {
+        flex-direction: row;
+        width: 60%;
+        flex-wrap: wrap;
+        box-shadow: -6px -1px 20px hsl(218, 22%, 67%);
+        border-radius: 10px;
+    }
+    .main_parent section {
+        padding: 0%;
+        width: 50%;
+        border-radius: 0%;
+        
+
+    }
+
+
+    /* join community section */
+    .main_parent .join_community {
+        padding-left: 5%;
+        width: 100%;
+        border-radius: 10px 10px 0 0;
+     
+    }
+    .main_parent .join_community .title_p {
+        white-space: unset;
+    }
+    .main_parent .join_community .title_p span {
+        display: block;
+    }
+    .main_parent .join_community .money_back_p {
+        white-space: unset;
+    }
+
+    /* why us section */
+    .main_parent .why_us {
+        border-radius: 0 0 10px 0;
+    }
+    .main_parent .why_us *{
+        margin: 10%;
+        
+
+    }
+    .main_parent .why_us p{
+        margin-top: 2%;
+        
+
+        
+
+    }
+    .main_parent .why_us h3{
+        margin: 0;
+        margin: 10% 10% 5%;
+    }
+
+
+    /* subscirption section */
+    .main_parent .subscirption {
+        padding-top: 3%;
+        border-radius: 0 0 0 10px;
+    }
+    .main_parent .subscirption h2{
+        font-size: x-large;
+    }
+
+}
+
+
+
+
